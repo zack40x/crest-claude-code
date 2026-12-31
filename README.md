@@ -1,6 +1,6 @@
 # Crest notch approvals for Claude Code
 
-Answer Claude Code's permission prompts and questions from your MacBook notch, with [Crest](https://crestnotch.app/claude-code-notch?ref=cc-plugin). The plugin is MIT licensed. Crest itself is a paid Mac app: answering Claude Code from the notch is part of Crest Pro, and every new install starts with a 7-day trial with no account or card.
+Answer Claude Code's permission prompts and questions from your MacBook notch, with [Crest](https://crestnotch.app/claude-code-notch?ref=cc-plugin). The plugin is MIT licensed. Crest itself is a paid Mac app: it's $24.99 once for 2 Macs, and every new install starts with a 7-day trial of everything, with no account and no card.
 
 Crest, the notch app for MacBook (crestnotch.app). Made by zack40x, the maker of Crest.
 
@@ -18,7 +18,7 @@ The plugin does not draw anything or answer anything itself. It runs Crest's own
 
 ## Install
 
-You need a Mac with [Crest](https://crestnotch.app/download?ref=cc-plugin) 5.2.0 or newer (7-day trial, then Crest Pro).
+You need a Mac with [Crest](https://crestnotch.app/download?ref=cc-plugin) 5.2.0 or newer (7-day trial, then $24.99 once).
 
 In Claude Code:
 
